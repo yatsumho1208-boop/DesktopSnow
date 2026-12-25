@@ -130,3 +130,9 @@ ctest --test-dir build --output-on-failure
 - **Fullscreen Applications:** Exclusive D3D fullscreen and maximized apps suppress the overlay on the affected monitor by design.
 - **Single-Layer Z-Order:** Falling snow clumps render on one topmost overlay per monitor until landing on the next visible surface.
 - **Cross-Monitor Window Dragging:** Snowballs and fireplaces transfer seamlessly across shared active monitor edges; dead-space borders bounce snowballs safely.
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 yatsumho1208-boop.
