@@ -1,0 +1,43 @@
+{
+  "display": {
+    "enabled": true,
+    "monitorMode": "all",
+    "monitorEnabled": {},
+    "snowfallDensity": 1.0,
+    "snowflakeSize": 1.0,
+    "fallingSpeed": 1.0,
+    "windStrength": 0.35,
+    "randomWind": true
+  },
+  "accumulation": {
+    "enabled": true,
+    "unlimitedDepth": false,
+    "accumulationSpeed": 1.0,
+    "maxSnowDepth": 38.0,
+    "windowMaxSnowDepth": 22.0,
+    "shovelWidth": 44.0,
+    "fireplaceHeatRadius": 220.0,
+    "fireplaceMeltSpeed": 1.0
+  },
+  "physics": {
+    "collectionSensitivity": 1.0,
+    "throwingStrength": 1.0,
+    "gravity": 780.0,
+    "restitution": 0.24,
+    "breakThreshold": 760.0,
+    "snowmanDecorations": true
+  },
+  "performance": {
+    "fpsLimit": 60,
+    "particleLimit": 350,
+    "lowResourceMode": false,
+    "adaptiveIdleFps": true,
+    "idleTimeoutSec": 30,
+    "pauseOnFullscreen": true
+  },
+  "general": {
+    "startWithWindows": false,
+    "paused": false,
+    "persistScene": true
+  }
+}

@@ -1,0 +1,16 @@
+# Build outputs & local release artifacts
+build/
+build-*/
+out/
+release/
+
+# IDE & editor files
+.vs/
+.vscode/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# Logs & temporary files
+*.log
+*.tmp
